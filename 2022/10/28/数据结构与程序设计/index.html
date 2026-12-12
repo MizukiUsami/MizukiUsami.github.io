@@ -1,26 +1,201 @@
-<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"><title>西南交通大学840数据结构与程序设计 | mizukiusami</title><meta name="author" content="mizukiusami"><meta name="copyright" content="mizukiusami"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="1.leetcode123456&#x2F;&#x2F; 弹出 x 的末尾数字 digitdigit &#x3D; x % 10x &#x2F;&#x3D; 10&#x2F;&#x2F; 将数字 digit 推入 rev 末尾rev &#x3D; rev * 10 + digit    例题：力扣7：回文数（逆序数字）也是西南交大2005年程序题第1题 12345678910111213class Solution &amp;#123;public:  int reverse(int">
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>西南交通大学 840 数据结构与程序设计 | mizukiusami</title><meta name="author" content="mizukiusami"><meta name="copyright" content="mizukiusami"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="ffffff"><meta name="description" content="1.leetcode123456&#x2F;&#x2F; 弹出 x 的末尾数字 digitdigit &#x3D; x % 10x &#x2F;&#x3D; 10&#x2F;&#x2F; 将数字 digit 推入 rev 末尾rev &#x3D; rev * 10 + digit    例题：力扣7：回文数（逆序数字）也是西南交大2005年程序题第1题 12345678910111213class Solution &amp;#123;public:  int reverse(int">
 <meta property="og:type" content="article">
-<meta property="og:title" content="西南交通大学840数据结构与程序设计">
+<meta property="og:title" content="西南交通大学 840 数据结构与程序设计">
 <meta property="og:url" content="https://mizukiusami.github.io/2022/10/28/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/index.html">
 <meta property="og:site_name" content="mizukiusami">
 <meta property="og:description" content="1.leetcode123456&#x2F;&#x2F; 弹出 x 的末尾数字 digitdigit &#x3D; x % 10x &#x2F;&#x3D; 10&#x2F;&#x2F; 将数字 digit 推入 rev 末尾rev &#x3D; rev * 10 + digit    例题：力扣7：回文数（逆序数字）也是西南交大2005年程序题第1题 12345678910111213class Solution &amp;#123;public:  int reverse(int">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://ts1.cn.mm.bing.net/th/id/R-C.789ac4e5650ddc9ae9accc748a93d262?rik=RUa92o7DWOIf4Q&riu=http%3a%2f%2fimage.sciencenet.cn%2fhome%2f202005%2f05%2f221746p7dn7pvr9zpkz8ba.jpg&ehk=T%2bgktUy9nesGXRdqGnl1kNyq%2bej5Oot2tzAdSy5njtQ%3d&risl=&pid=ImgRaw&r=0">
+<meta property="og:image" content="https://mizukiusami.github.io/img/avatar.jpeg">
 <meta property="article:published_time" content="2022-10-28T15:17:00.000Z">
-<meta property="article:modified_time" content="2023-06-01T03:11:01.580Z">
+<meta property="article:modified_time" content="2022-10-28T15:17:00.000Z">
 <meta property="article:author" content="mizukiusami">
-<meta property="article:tag" content="西南交大840考研">
+<meta property="article:tag" content="考研">
+<meta property="article:tag" content="数据结构">
+<meta property="article:tag" content="西南交大">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://ts1.cn.mm.bing.net/th/id/R-C.789ac4e5650ddc9ae9accc748a93d262?rik=RUa92o7DWOIf4Q&riu=http%3a%2f%2fimage.sciencenet.cn%2fhome%2f202005%2f05%2f221746p7dn7pvr9zpkz8ba.jpg&ehk=T%2bgktUy9nesGXRdqGnl1kNyq%2bej5Oot2tzAdSy5njtQ%3d&risl=&pid=ImgRaw&r=0"><link rel="shortcut icon" href="/img/avatar.jpg"><link rel="canonical" href="https://mizukiusami.github.io/2022/10/28/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+<meta name="twitter:image" content="https://mizukiusami.github.io/img/avatar.jpeg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "西南交通大学 840 数据结构与程序设计",
+  "url": "https://mizukiusami.github.io/2022/10/28/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/",
+  "image": "https://mizukiusami.github.io/img/avatar.jpeg",
+  "datePublished": "2022-10-28T15:17:00.000Z",
+  "dateModified": "2022-10-28T15:17:00.000Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "mizukiusami",
+      "url": "https://mizukiusami.github.io"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/avatar.jpg"><link rel="canonical" href="https://mizukiusami.github.io/2022/10/28/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/index.html"><link rel="preconnect" href="https://fastly.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.3"><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          const mediaQueryDark = window.matchMedia('(prefers-color-scheme: dark)')
+          const mediaQueryLight = window.matchMedia('(prefers-color-scheme: light)')
+
+          if (theme === undefined) {
+            if (mediaQueryLight.matches) activateLightMode()
+            else if (mediaQueryDark.matches) activateDarkMode()
+            else {
+              const hour = new Date().getHours()
+              const start = 6
+              const end = 18
+              const isNight =
+                start < end
+                    ? hour < start || hour >= end
+                    : hour >= start || hour < end
+              isNight ? activateDarkMode() : activateLightMode()
+            }
+            mediaQueryDark.addEventListener('change', e => {
+              if (saveToLocal.get('theme') === undefined) {
+                e.matches ? activateDarkMode() : activateLightMode()
+              }
+            })
+          } else {
+            theme === 'light' ? activateLightMode() : activateDarkMode()
+          }
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
   root: '/',
   algolia: undefined,
-  localSearch: undefined,
-  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"简"},
-  noticeOutdate: undefined,
-  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false},
+  localSearch: {"path":"/search.xml","preload":false,"top_n_per_article":1,"unescape":true,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":true},
   copy: {
     success: '复制成功',
-    error: '复制错误',
+    error: '复制失败',
     noSupport: '浏览器不支持'
   },
   relativeDate: {
@@ -28,7 +203,7 @@
     post: false
   },
   runtime: '天',
-  date_suffix: {
+  dateSuffix: {
     just: '刚刚',
     min: '分钟前',
     hour: '小时前',
@@ -38,127 +213,33 @@
   copyright: undefined,
   lightbox: 'fancybox',
   Snackbar: undefined,
-  source: {
-    justifiedGallery: {
-      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
-      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
-    }
+  infinitegrid: {
+    js: 'https://fastly.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
   },
   isPhotoFigcaption: false,
-  islazyload: false,
-  isAnchor: false
+  islazyloadPlugin: true,
+  isAnchor: true,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: true
 }</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
-  title: '西南交通大学840数据结构与程序设计',
-  isPost: true,
-  isHome: false,
+  title: '西南交通大学 840 数据结构与程序设计',
   isHighlightShrink: false,
   isToc: true,
-  postUpdate: '2023-06-01 11:11:01'
-}</script><noscript><style type="text/css">
-  #nav {
-    opacity: 1
-  }
-  .justified-gallery img {
-    opacity: 1
-  }
-
-  #recent-posts time,
-  #post-meta time {
-    display: inline !important
-  }
-</style></noscript><script>(win=>{
-    win.saveToLocal = {
-      set: function setWithExpiry(key, value, ttl) {
-        if (ttl === 0) return
-        const now = new Date()
-        const expiryDay = ttl * 86400000
-        const item = {
-          value: value,
-          expiry: now.getTime() + expiryDay,
-        }
-        localStorage.setItem(key, JSON.stringify(item))
-      },
-
-      get: function getWithExpiry(key) {
-        const itemStr = localStorage.getItem(key)
-
-        if (!itemStr) {
-          return undefined
-        }
-        const item = JSON.parse(itemStr)
-        const now = new Date()
-
-        if (now.getTime() > item.expiry) {
-          localStorage.removeItem(key)
-          return undefined
-        }
-        return item.value
-      }
-    }
-  
-    win.getScript = url => new Promise((resolve, reject) => {
-      const script = document.createElement('script')
-      script.src = url
-      script.async = true
-      script.onerror = reject
-      script.onload = script.onreadystatechange = function() {
-        const loadState = this.readyState
-        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
-        script.onload = script.onreadystatechange = null
-        resolve()
-      }
-      document.head.appendChild(script)
-    })
-  
-      win.activateDarkMode = function () {
-        document.documentElement.setAttribute('data-theme', 'dark')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
-        }
-      }
-      win.activateLightMode = function () {
-        document.documentElement.setAttribute('data-theme', 'light')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
-        }
-      }
-      const t = saveToLocal.get('theme')
-    
-          if (t === 'dark') activateDarkMode()
-          else if (t === 'light') activateLightMode()
-        
-      const asideStatus = saveToLocal.get('aside-status')
-      if (asideStatus !== undefined) {
-        if (asideStatus === 'hide') {
-          document.documentElement.classList.add('hide-aside')
-        } else {
-          document.documentElement.classList.remove('hide-aside')
-        }
-      }
-    
-    const detectApple = () => {
-      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
-        document.documentElement.classList.add('apple')
-      }
-    }
-    detectApple()
-    })(window)</script><meta name="generator" content="Hexo 6.3.0"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>const preloader = {
-  endLoading: () => {
-    document.body.style.overflow = 'auto';
-    document.getElementById('loading-box').classList.add("loaded")
-  },
-  initLoading: () => {
-    document.body.style.overflow = '';
-    document.getElementById('loading-box').classList.remove("loaded")
-
-  }
+  pageType: 'post'
+}</script><link rel="preconnect" href="https://fastly.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaigbscreen.css"><link rel="stylesheet" href="/css/anime.css"><meta name="generator" content="Hexo 6.3.0"></head><body><script>window.paceOptions = {
+  restartOnPushState: false
 }
-window.addEventListener('load',()=> { preloader.endLoading() })
 
-if (false) {
-  document.addEventListener('pjax:send', () => { preloader.initLoading() })
-  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
-}</script><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="/img/avatar.jpeg" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">19</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">18</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">8</div></a></div><hr/><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('https://ts1.cn.mm.bing.net/th/id/R-C.789ac4e5650ddc9ae9accc748a93d262?rik=RUa92o7DWOIf4Q&amp;riu=http%3a%2f%2fimage.sciencenet.cn%2fhome%2f202005%2f05%2f221746p7dn7pvr9zpkz8ba.jpg&amp;ehk=T%2bgktUy9nesGXRdqGnl1kNyq%2bej5Oot2tzAdSy5njtQ%3d&amp;risl=&amp;pid=ImgRaw&amp;r=0')"><nav id="nav"><span id="blog_name"><a id="site-name" href="/">mizukiusami</a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div></div><div id="toggle-menu"><a class="site-page"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">西南交通大学840数据结构与程序设计</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2022-10-28T15:17:00.000Z" title="发表于 2022-10-28 23:17:00">2022-10-28</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2023-06-01T03:11:01.580Z" title="更新于 2023-06-01 11:11:01">2023-06-01</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/">数据结构与程序设计</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">字数总计:</span><span class="word-count">5.8k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>26分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="西南交通大学840数据结构与程序设计"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><h1 id="1-leetcode"><a href="#1-leetcode" class="headerlink" title="1.leetcode"></a><strong>1.leetcode</strong></h1><figure class="highlight c++"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 弹出 x 的末尾数字 digit</span></span><br><span class="line">digit = x % <span class="number">10</span></span><br><span class="line">x /= <span class="number">10</span></span><br><span class="line"></span><br><span class="line"><span class="comment">// 将数字 digit 推入 rev 末尾</span></span><br><span class="line">rev = rev * <span class="number">10</span> + digit</span><br></pre></td></tr></table></figure>
+btf.addGlobalFn('pjaxSend', () => {
+  Pace.restart()
+}, 'pace_restart')
+
+</script><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/pace-js@1.3.1/themes/blue/pace-theme-minimal.min.css"/><script src="https://fastly.jsdelivr.net/npm/pace-js@1.3.1/pace.min.js"></script><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/avatar.jpeg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">18</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">36</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">5</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url(/img/banner.jpg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">mizukiusami</span></a><a class="nav-page-title" href="/"><span class="site-name">西南交通大学 840 数据结构与程序设计</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">西南交通大学 840 数据结构与程序设计<a class="post-edit-link" href="https://github.com/MizukiUsami/blog-source/edit/main/source/_posts/数据结构与程序设计.md" title="编辑" target="_blank"><i class="fas fa-pencil-alt"></i></a></h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="fa-fw post-meta-icon far fa-calendar-alt"></i><span class="post-meta-label">发表于</span><time datetime="2022-10-28T15:17:00.000Z" title="发表于 2022-10-28 23:17:00">2022-10-28</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/">数据结构与程序设计</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">4863</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>22 分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><div id="post-outdate-notice" data="{&quot;limitDay&quot;:365,&quot;messagePrev&quot;:&quot;距上次更新已&quot;,&quot;messageNext&quot;:&quot;天，内容可能已经过时。&quot;,&quot;postUpdate&quot;:&quot;2022-10-28 23:17:00&quot;}" hidden></div><h1 id="1-leetcode"><a href="#1-leetcode" class="headerlink" title="1.leetcode"></a>1.leetcode</h1><figure class="highlight c++"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 弹出 x 的末尾数字 digit</span></span><br><span class="line">digit = x % <span class="number">10</span></span><br><span class="line">x /= <span class="number">10</span></span><br><span class="line"></span><br><span class="line"><span class="comment">// 将数字 digit 推入 rev 末尾</span></span><br><span class="line">rev = rev * <span class="number">10</span> + digit</span><br></pre></td></tr></table></figure>
 
 
 
@@ -167,8 +248,8 @@ if (false) {
 
 
 
-<h1 id="2-王道"><a href="#2-王道" class="headerlink" title="2.王道"></a><strong>2.王道</strong></h1><h1 id="3-天勤"><a href="#3-天勤" class="headerlink" title="3.天勤"></a><strong>3.天勤</strong></h1><h2 id="例6-1：求二叉树存储的算术表达式的值"><a href="#例6-1：求二叉树存储的算术表达式的值" class="headerlink" title="例6-1：求二叉树存储的算术表达式的值"></a>例6-1：求二叉树存储的算术表达式的值</h2><p>题目：表达式存储在二叉树中，编写算法求值。</p>
-<img src="1628590460929.jpg" alt="1628590460929" style="zoom:25%;" />
+<h1 id="2-王道"><a href="#2-王道" class="headerlink" title="2.王道"></a>2.王道</h1><h1 id="3-天勤"><a href="#3-天勤" class="headerlink" title="3.天勤"></a>3.天勤</h1><h2 id="例6-1：求二叉树存储的算术表达式的值"><a href="#例6-1：求二叉树存储的算术表达式的值" class="headerlink" title="例6-1：求二叉树存储的算术表达式的值"></a>例6-1：求二叉树存储的算术表达式的值</h2><p>题目：表达式存储在二叉树中，编写算法求值。</p>
+<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="1628590460929.jpg" alt="1628590460929" style="zoom:25%;" />
 
 <p>分析：先求左再求右，读取根结点符号，计算值。所以采用后序遍历</p>
 <p>代码：</p>
@@ -204,13 +285,13 @@ if (false) {
 
 
 
-<h1 id="4-西南交大2005年840程序题"><a href="#4-西南交大2005年840程序题" class="headerlink" title="4.西南交大2005年840程序题"></a><strong>4.西南交大2005年840程序题</strong></h1><h2 id="第2题：求字符串中出现整数个数"><a href="#第2题：求字符串中出现整数个数" class="headerlink" title="第2题：求字符串中出现整数个数"></a>第2题：求字符串中出现整数个数</h2><p>错误：-号在数字中间和数字末尾会输出错误</p>
+<h1 id="4-西南交大2005年840程序题"><a href="#4-西南交大2005年840程序题" class="headerlink" title="4.西南交大2005年840程序题"></a>4.西南交大2005年840程序题</h1><h2 id="第2题：求字符串中出现整数个数"><a href="#第2题：求字符串中出现整数个数" class="headerlink" title="第2题：求字符串中出现整数个数"></a>第2题：求字符串中出现整数个数</h2><p>错误：-号在数字中间和数字末尾会输出错误</p>
 <p>题目：输入一个字符串，内有数字和非数字字符，如b56x6g*6454er790v将其中连续数字作为一个长整型数依次存入数组a中，例：56存入a[0]，6存入a[1]。。。统计有多少整数，并输出。假设不存在溢出情况，字符串中存在“-”号要将其后数字看作负数。</p>
 <figure class="highlight c++"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br><span class="line">74</span><br><span class="line">75</span><br><span class="line">76</span><br><span class="line">77</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;stdio.h&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;string.h&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;ctype.h&gt;</span></span></span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int</span> <span class="title">myatoi2</span><span class="params">(<span class="type">char</span>* a)</span></span></span><br><span class="line"><span class="function"></span>&#123;</span><br><span class="line">	<span class="keyword">if</span>(a[<span class="number">0</span>]!=<span class="string">&#x27;-&#x27;</span>) <span class="comment">//正整数转换</span></span><br><span class="line">	&#123;</span><br><span class="line">		<span class="type">int</span> len=<span class="built_in">strlen</span>(a),i,j,n=<span class="number">0</span>;</span><br><span class="line">		<span class="type">int</span> sum=<span class="number">0</span>;</span><br><span class="line">		<span class="keyword">for</span>(i=<span class="number">0</span>;i&lt;len;i++)</span><br><span class="line">		&#123;</span><br><span class="line">			<span class="type">int</span> bitsum;</span><br><span class="line">			bitsum=a[i]-<span class="string">&#x27;0&#x27;</span>;</span><br><span class="line">			<span class="keyword">for</span>(j=<span class="number">0</span>;j&lt;len-i<span class="number">-1</span>;j++)</span><br><span class="line">			&#123;</span><br><span class="line">				bitsum*=<span class="number">10</span>;</span><br><span class="line">			&#125;</span><br><span class="line">			sum+=bitsum;</span><br><span class="line">		&#125;</span><br><span class="line">		<span class="keyword">return</span> sum;</span><br><span class="line">	&#125;</span><br><span class="line">	<span class="keyword">else</span> <span class="keyword">if</span>(a[<span class="number">0</span>]==<span class="string">&#x27;-&#x27;</span> &amp;&amp; a[<span class="number">1</span>]&gt;=<span class="string">&#x27;0&#x27;</span>&amp;&amp;a[<span class="number">1</span>]&lt;=<span class="string">&#x27;9&#x27;</span>) <span class="comment">//正常负号转换</span></span><br><span class="line">	&#123;</span><br><span class="line">		<span class="keyword">return</span> -<span class="built_in">myatoi2</span>(&amp;(a[<span class="number">1</span>]));</span><br><span class="line">	&#125;</span><br><span class="line">	<span class="keyword">else</span> <span class="comment">//消除连续负号影响</span></span><br><span class="line">	&#123;</span><br><span class="line">		<span class="keyword">return</span> <span class="built_in">myatoi2</span>(&amp;(a[<span class="number">1</span>]));</span><br><span class="line">	&#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">getnum</span><span class="params">(<span class="type">char</span>* str,<span class="type">int</span>* num)</span></span></span><br><span class="line"><span class="function"></span>&#123;</span><br><span class="line">	<span class="type">int</span> i=<span class="number">0</span>,j=<span class="number">0</span>,k=<span class="number">0</span>,m=<span class="number">0</span>;</span><br><span class="line">	<span class="type">char</span> temp[<span class="number">10</span>]=&#123;<span class="number">0</span>&#125;;</span><br><span class="line">	<span class="keyword">while</span>(str[i]!=<span class="string">&#x27;\0&#x27;</span>)</span><br><span class="line">	&#123;</span><br><span class="line">		<span class="keyword">if</span>(str[i]&gt;=<span class="string">&#x27;0&#x27;</span>&amp;&amp;str[i]&lt;=<span class="string">&#x27;9&#x27;</span>||str[i]==<span class="string">&#x27;-&#x27;</span>)</span><br><span class="line">		&#123;</span><br><span class="line">			<span class="keyword">if</span>(m!=<span class="number">0</span>&amp;&amp;str[i]==<span class="string">&#x27;-&#x27;</span>) <span class="comment">//消除数字中间负号影响</span></span><br><span class="line">			&#123;</span><br><span class="line">				<span class="keyword">if</span>(m!=<span class="number">1</span>) <span class="comment">//消除连续负号影响</span></span><br><span class="line">				&#123;</span><br><span class="line">					num[k++]=<span class="built_in">myatoi2</span>(temp);</span><br><span class="line">				&#125;</span><br><span class="line">				<span class="built_in">memset</span>(temp,<span class="number">0</span>,<span class="number">10</span>); <span class="comment">//C 库函数 void *memset(void *str, int c, size_t n) 复制字符 c（一个无符号字符）到参数 str 所指向的字符串的前 n 个字符。</span></span><br><span class="line">				j=<span class="number">0</span>;</span><br><span class="line">				m=<span class="number">0</span>;</span><br><span class="line">				<span class="keyword">continue</span>;</span><br><span class="line">			&#125;</span><br><span class="line">			m++;</span><br><span class="line">			temp[j++]=str[i];</span><br><span class="line">		&#125;</span><br><span class="line">		<span class="keyword">else</span> <span class="keyword">if</span>((str[i<span class="number">-1</span>]&gt;=<span class="string">&#x27;0&#x27;</span> &amp;&amp; str[i<span class="number">-1</span>]&lt;=<span class="string">&#x27;9&#x27;</span>)) <span class="comment">//如果当前不是数字然后前一位是数字</span></span><br><span class="line">		&#123;</span><br><span class="line">			num[k++]=<span class="built_in">myatoi2</span>(temp);</span><br><span class="line">			<span class="built_in">memset</span>(temp,<span class="number">0</span>,<span class="number">10</span>);</span><br><span class="line">			j=<span class="number">0</span>;</span><br><span class="line">			m=<span class="number">0</span>;</span><br><span class="line">		&#125;</span><br><span class="line">		i++;</span><br><span class="line">	&#125;</span><br><span class="line">	<span class="keyword">if</span>(j!=<span class="number">0</span>)</span><br><span class="line">	   num[k++]=<span class="built_in">myatoi2</span>(temp); </span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">main</span><span class="params">()</span></span></span><br><span class="line"><span class="function"></span>&#123;</span><br><span class="line">	<span class="type">int</span> numarr[<span class="number">4</span>],i;</span><br><span class="line">	<span class="type">char</span> *arr=<span class="string">&quot;abc---897def-67890is9876asd34jmk&quot;</span>;</span><br><span class="line">	<span class="built_in">getnum</span>(arr,numarr);</span><br><span class="line">	<span class="keyword">for</span>(i=<span class="number">0</span>;i&lt;<span class="number">4</span>;i++)</span><br><span class="line">	&#123;</span><br><span class="line">		<span class="built_in">printf</span>(<span class="string">&quot;%d &quot;</span>,numarr[i]);</span><br><span class="line">	&#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
 
 
-<h1 id="5-西南交大2006年840程序题"><a href="#5-西南交大2006年840程序题" class="headerlink" title="5.西南交大2006年840程序题"></a><strong>5.西南交大2006年840程序题</strong></h1><h2 id="第2题：返回正整数指定某位数"><a href="#第2题：返回正整数指定某位数" class="headerlink" title="第2题：返回正整数指定某位数"></a>第2题：返回正整数指定某位数</h2><p>题目：编写函数Digit(int n,int k)，函数返回正整数n左起第k位数，若位数不够返回-1</p>
+<h1 id="5-西南交大2006年840程序题"><a href="#5-西南交大2006年840程序题" class="headerlink" title="5.西南交大2006年840程序题"></a>5.西南交大2006年840程序题</h1><h2 id="第2题：返回正整数指定某位数"><a href="#第2题：返回正整数指定某位数" class="headerlink" title="第2题：返回正整数指定某位数"></a>第2题：返回正整数指定某位数</h2><p>题目：编写函数Digit(int n,int k)，函数返回正整数n左起第k位数，若位数不够返回-1</p>
 <p>例如：Digit(31415926,6)&#x3D;9</p>
 <p>​		   Digit(3141,5)&#x3D;-1</p>
 <p>原理：将数字从低位到高位拆分一个一个放进数组，再利用数组下标来定位具体位数</p>
@@ -238,7 +319,7 @@ if (false) {
 
 
 
-<h1 id="6-西南交大2007年840程序题"><a href="#6-西南交大2007年840程序题" class="headerlink" title="6.西南交大2007年840程序题"></a><strong>6.西南交大2007年840程序题</strong></h1><h2 id="第1题：迭代求平方根"><a href="#第1题：迭代求平方根" class="headerlink" title="第1题：迭代求平方根"></a>第1题：迭代求平方根</h2><p>题目：用迭代法求a的平方根，迭代公式：x[n+1]&#x3D;(x[n]+a&#x2F;x[n]),要求前后两次绝对值差小于10的-5次方</p>
+<h1 id="6-西南交大2007年840程序题"><a href="#6-西南交大2007年840程序题" class="headerlink" title="6.西南交大2007年840程序题"></a>6.西南交大2007年840程序题</h1><h2 id="第1题：迭代求平方根"><a href="#第1题：迭代求平方根" class="headerlink" title="第1题：迭代求平方根"></a>第1题：迭代求平方根</h2><p>题目：用迭代法求a的平方根，迭代公式：x[n+1]&#x3D;(x[n]+a&#x2F;x[n]),要求前后两次绝对值差小于10的-5次方</p>
 <figure class="highlight c++"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;stdio.h&gt;</span></span></span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">main</span><span class="params">()</span></span></span><br><span class="line"><span class="function"></span>&#123;</span><br><span class="line">	<span class="type">double</span> a,b,x;</span><br><span class="line">	<span class="built_in">printf</span>(<span class="string">&quot;please enter a number(&gt;0) to get sqrt:&quot;</span>);</span><br><span class="line">	<span class="built_in">scanf</span>(<span class="string">&quot;%lf&quot;</span>,&amp;x);</span><br><span class="line">	a=<span class="number">1.0</span>;</span><br><span class="line">	<span class="keyword">while</span>((<span class="built_in">fabs</span>(a-b)&gt;<span class="number">1e-5</span>))</span><br><span class="line">	&#123;</span><br><span class="line">		b=a;</span><br><span class="line">		a=(b+x/b)/<span class="number">2</span>;</span><br><span class="line">	&#125;</span><br><span class="line">	<span class="built_in">printf</span>(<span class="string">&quot;the sqrt is:%0.3lf\n&quot;</span>,b);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
 <p>牛顿迭代法：大致就是通过迭代公式求a b，当a b足够接近时b值即为所求平方根</p>
@@ -256,19 +337,19 @@ if (false) {
 
 
 
-<h1 id="7-西南交大2008年840程序题"><a href="#7-西南交大2008年840程序题" class="headerlink" title="7.西南交大2008年840程序题"></a><strong>7.西南交大2008年840程序题</strong></h1><h2 id="第4题：求二叉树高度"><a href="#第4题：求二叉树高度" class="headerlink" title="第4题：求二叉树高度"></a>第4题：求二叉树高度</h2><p>题目：设计算法求二叉树高度</p>
+<h1 id="7-西南交大2008年840程序题"><a href="#7-西南交大2008年840程序题" class="headerlink" title="7.西南交大2008年840程序题"></a>7.西南交大2008年840程序题</h1><h2 id="第4题：求二叉树高度"><a href="#第4题：求二叉树高度" class="headerlink" title="第4题：求二叉树高度"></a>第4题：求二叉树高度</h2><p>题目：设计算法求二叉树高度</p>
 <figure class="highlight c++"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">//后序遍历求高度</span></span><br><span class="line"><span class="function"><span class="type">int</span> <span class="title">Depth</span><span class="params">(BiTree &amp;T)</span></span></span><br><span class="line"><span class="function"></span>&#123;</span><br><span class="line">    <span class="type">int</span> m,n;</span><br><span class="line">    <span class="keyword">if</span>(!T) <span class="comment">//树空</span></span><br><span class="line">    &#123;</span><br><span class="line">        <span class="keyword">return</span> <span class="number">0</span>;</span><br><span class="line">	&#125;</span><br><span class="line">    m=<span class="built_in">Depth</span>(T-&gt;lchild); <span class="comment">//左子树高度</span></span><br><span class="line">    n=<span class="built_in">Depth</span>(T-&gt;rchild); <span class="comment">//右子树高度</span></span><br><span class="line">    <span class="keyword">return</span> (m&gt;n?m:n)+<span class="number">1</span>; <span class="comment">//回退,加上当前层高度再回退</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
 
 
-<h1 id="2012-840"><a href="#2012-840" class="headerlink" title="2012 840"></a><strong>2012 840</strong></h1><ol start="4">
+<h1 id="2012-840"><a href="#2012-840" class="headerlink" title="2012 840"></a>2012 840</h1><ol start="4">
 <li></li>
 </ol>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;stdio.h&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;string.h&gt;</span></span></span><br><span class="line"></span><br><span class="line"><span class="type">void</span> <span class="title function_">main</span><span class="params">()</span></span><br><span class="line">&#123;</span><br><span class="line">	<span class="type">char</span> c;</span><br><span class="line">	<span class="type">char</span> s[<span class="number">100</span>];</span><br><span class="line">	<span class="type">int</span> i=<span class="number">0</span>,l=<span class="number">0</span>,h=<span class="number">0</span>;</span><br><span class="line">	<span class="keyword">while</span>((c=getchar())!=<span class="string">&#x27;@&#x27;</span>)</span><br><span class="line">	&#123;</span><br><span class="line">		s[i++]=c;</span><br><span class="line">	&#125;</span><br><span class="line">	s[i]=<span class="string">&#x27;\0&#x27;</span>;</span><br><span class="line">	h=i<span class="number">-1</span>;</span><br><span class="line">	<span class="keyword">while</span>(l&lt;h)</span><br><span class="line">	&#123;</span><br><span class="line">		<span class="keyword">if</span>(s[l++]!=s[h--])</span><br><span class="line">		&#123;</span><br><span class="line">			<span class="built_in">printf</span>(<span class="string">&quot;not hui wen\n&quot;</span>);</span><br><span class="line">			<span class="keyword">break</span>;</span><br><span class="line">		&#125;</span><br><span class="line">		<span class="keyword">if</span>(l&gt;=h)</span><br><span class="line">		&#123;</span><br><span class="line">			<span class="built_in">printf</span>(<span class="string">&quot;hui wen\n&quot;</span>);</span><br><span class="line">		&#125;</span><br><span class="line">	&#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
 
 
-<h1 id="8-西南交大2013年840程序题"><a href="#8-西南交大2013年840程序题" class="headerlink" title="8.西南交大2013年840程序题"></a><strong>8.西南交大2013年840程序题</strong></h1><h2 id="第2题：打印指定字符画"><a href="#第2题：打印指定字符画" class="headerlink" title="第2题：打印指定字符画"></a>第2题：打印指定字符画</h2><p>题目：打印如下</p>
+<h1 id="8-西南交大2013年840程序题"><a href="#8-西南交大2013年840程序题" class="headerlink" title="8.西南交大2013年840程序题"></a>8.西南交大2013年840程序题</h1><h2 id="第2题：打印指定字符画"><a href="#第2题：打印指定字符画" class="headerlink" title="第2题：打印指定字符画"></a>第2题：打印指定字符画</h2><p>题目：打印如下</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">  *</span><br><span class="line"> ***</span><br><span class="line">*****</span><br></pre></td></tr></table></figure>
 
 <p>到控制台和文件中</p>
@@ -281,7 +362,7 @@ if (false) {
 
 
 
-<h1 id="9-西南交大2014年程序题"><a href="#9-西南交大2014年程序题" class="headerlink" title="9.西南交大2014年程序题"></a><strong>9.西南交大2014年程序题</strong></h1><ol>
+<h1 id="9-西南交大2014年程序题"><a href="#9-西南交大2014年程序题" class="headerlink" title="9.西南交大2014年程序题"></a>9.西南交大2014年程序题</h1><ol>
 <li></li>
 </ol>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;stdio.h&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;math.h&gt;</span></span></span><br><span class="line"></span><br><span class="line"><span class="type">void</span> <span class="title function_">main</span><span class="params">()</span></span><br><span class="line">&#123;</span><br><span class="line">    <span class="type">float</span> i=<span class="number">1</span>,j=<span class="number">1</span>,sum=<span class="number">0</span>,n=<span class="built_in">pow</span>(<span class="number">10</span>,<span class="number">-6</span>);</span><br><span class="line">    <span class="keyword">while</span>(<span class="built_in">fabs</span>(<span class="number">4</span>*i/j)&gt;=n)</span><br><span class="line">    &#123;</span><br><span class="line">        sum+=<span class="number">4</span>*i/j;</span><br><span class="line">        i*=<span class="number">-1</span>;</span><br><span class="line">        j+=<span class="number">2</span>;</span><br><span class="line">    &#125;</span><br><span class="line">    <span class="built_in">printf</span>(<span class="string">&quot;%.4f&quot;</span>,sum);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
@@ -301,7 +382,7 @@ if (false) {
 
 
 
-<h1 id="10-西南交大2017年840程序题"><a href="#10-西南交大2017年840程序题" class="headerlink" title="10.西南交大2017年840程序题"></a><strong>10.西南交大2017年840程序题</strong></h1><h2 id="第2题：存储学生信息"><a href="#第2题：存储学生信息" class="headerlink" title="第2题：存储学生信息"></a>第2题：存储学生信息</h2><p>题目：N个学生，信息有学号、姓名、三门课成绩、三门课平均分。从键盘输入前三个信息，平均分由输入算出，最后将结果存放到文件中</p>
+<h1 id="10-西南交大2017年840程序题"><a href="#10-西南交大2017年840程序题" class="headerlink" title="10.西南交大2017年840程序题"></a>10.西南交大2017年840程序题</h1><h2 id="第2题：存储学生信息"><a href="#第2题：存储学生信息" class="headerlink" title="第2题：存储学生信息"></a>第2题：存储学生信息</h2><p>题目：N个学生，信息有学号、姓名、三门课成绩、三门课平均分。从键盘输入前三个信息，平均分由输入算出，最后将结果存放到文件中</p>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;stdio.h&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span> <span class="string">&lt;malloc.h&gt;</span></span></span><br><span class="line"></span><br><span class="line"><span class="keyword">typedef</span> <span class="class"><span class="keyword">struct</span> <span class="title">Stu</span></span></span><br><span class="line"><span class="class">&#123;</span></span><br><span class="line">	<span class="comment">//char* stuNum;  //可以用成员指针来表示字符串，但结构体成员指针需要初始化，否则报错</span></span><br><span class="line">	<span class="type">char</span> stuNum[<span class="number">20</span>];</span><br><span class="line">	<span class="type">char</span> name[<span class="number">20</span>];</span><br><span class="line">	<span class="type">float</span> score[<span class="number">3</span>];</span><br><span class="line">	<span class="type">float</span> avg;</span><br><span class="line">&#125;Stu;</span><br><span class="line"></span><br><span class="line"><span class="type">void</span> <span class="title function_">main</span><span class="params">()</span></span><br><span class="line">&#123;</span><br><span class="line">	<span class="type">int</span> N;</span><br><span class="line">	FILE* file;</span><br><span class="line">	file = fopen(<span class="string">&quot;test.txt&quot;</span>, <span class="string">&quot;w&quot;</span>);</span><br><span class="line"></span><br><span class="line">	<span class="built_in">printf</span>(<span class="string">&quot;学生信息数量:&quot;</span>);</span><br><span class="line">	<span class="built_in">scanf</span>(<span class="string">&quot;%d&quot;</span>, &amp;N);</span><br><span class="line"></span><br><span class="line">	Stu* stus = (Stu*)<span class="built_in">malloc</span>(<span class="keyword">sizeof</span>(Stu) * N);</span><br><span class="line">	<span class="keyword">for</span> (<span class="type">int</span> i = <span class="number">0</span>; i &lt; N; i++)</span><br><span class="line">	&#123;</span><br><span class="line">		<span class="comment">//stus[i].stuNum = (char*)malloc(sizeof(char));  //结构体成员指针初始化（无论存多少数据，初始化开辟一个对应空间即可）</span></span><br><span class="line">		<span class="built_in">printf</span>(<span class="string">&quot;\n输入%d号学生信息(学号 姓名 三科成绩):&quot;</span>, i);</span><br><span class="line">		<span class="built_in">scanf</span>(<span class="string">&quot;%s %s %f %f %f&quot;</span>, stus[i].stuNum, stus[i].name, &amp;stus[i].score[<span class="number">0</span>], &amp;stus[i].score[<span class="number">1</span>], &amp;stus[i].score[<span class="number">2</span>]);</span><br><span class="line">		stus[i].avg = (stus[i].score[<span class="number">0</span>] + stus[i].score[<span class="number">1</span>] + stus[i].score[<span class="number">2</span>]) / <span class="number">3</span>;</span><br><span class="line"></span><br><span class="line">		<span class="built_in">fprintf</span>(file, <span class="string">&quot; %s %s %f %f %f %f\n&quot;</span>, stus[i].stuNum, stus[i].name, stus[i].score[<span class="number">0</span>], stus[i].score[<span class="number">1</span>], stus[i].score[<span class="number">2</span>],stus[i].avg);</span><br><span class="line">	&#125;</span><br><span class="line">	fclose(file);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
 <p>使用fwrite版本：</p>
@@ -309,7 +390,7 @@ if (false) {
 
 
 
-<h1 id="11-西南交大2014年959程序题"><a href="#11-西南交大2014年959程序题" class="headerlink" title="11.西南交大2014年959程序题"></a><strong>11.西南交大2014年959程序题</strong></h1><h2 id="第10题（填空题）：交换二叉树左右子树"><a href="#第10题（填空题）：交换二叉树左右子树" class="headerlink" title="第10题（填空题）：交换二叉树左右子树"></a>第10题（填空题）：交换二叉树左右子树</h2><p>题目：交换二叉树左右子树</p>
+<h1 id="11-西南交大2014年959程序题"><a href="#11-西南交大2014年959程序题" class="headerlink" title="11.西南交大2014年959程序题"></a>11.西南交大2014年959程序题</h1><h2 id="第10题（填空题）：交换二叉树左右子树"><a href="#第10题（填空题）：交换二叉树左右子树" class="headerlink" title="第10题（填空题）：交换二叉树左右子树"></a>第10题（填空题）：交换二叉树左右子树</h2><p>题目：交换二叉树左右子树</p>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span><span class="string">&lt;stdio.h&gt;</span></span></span><br><span class="line"></span><br><span class="line"><span class="keyword">typedef</span>	<span class="class"><span class="keyword">struct</span> <span class="title">BiTNode</span></span></span><br><span class="line"><span class="class">&#123;</span></span><br><span class="line">	<span class="class"><span class="keyword">struct</span> <span class="title">BiTNode</span>* <span class="title">lchild</span>, * <span class="title">rchild</span>;</span></span><br><span class="line">	<span class="type">int</span> value;</span><br><span class="line">&#125;*BiTree,BiTNode;</span><br><span class="line"></span><br><span class="line"><span class="type">void</span> <span class="title function_">Swap</span><span class="params">(BiTree bt)</span></span><br><span class="line">&#123;</span><br><span class="line">	<span class="keyword">if</span> (bt == <span class="literal">NULL</span>)</span><br><span class="line">	&#123;</span><br><span class="line">		<span class="keyword">return</span>;</span><br><span class="line">	&#125;</span><br><span class="line">	BiTree temp;</span><br><span class="line">	Swap(bt-&gt;lchild);</span><br><span class="line">	Swap(bt-&gt;rchild);</span><br><span class="line"></span><br><span class="line">	temp = bt-&gt;lchild;</span><br><span class="line">	bt-&gt;lchild = bt-&gt;rchild;</span><br><span class="line">	bt-&gt;rchild = temp;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
 
@@ -356,22 +437,79 @@ if (false) {
 <p>2.斐波那契数列最大公约数定理gcd(Fn, Fm) &#x3D; F(gcd(n, m))</p>
 <h1 id="关于C-x2F-C-的四舍五入机制"><a href="#关于C-x2F-C-的四舍五入机制" class="headerlink" title="关于C&#x2F;C++的四舍五入机制"></a>关于C&#x2F;C++的四舍五入机制</h1><figure class="highlight c++"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="type">int</span> <span class="title">main</span><span class="params">()</span></span></span><br><span class="line"><span class="function"></span>&#123;</span><br><span class="line">	<span class="built_in">printf</span>(<span class="string">&quot;%0.1f\n&quot;</span>, <span class="number">0.55</span>); <span class="comment">//结果：0.6  保留小数位会四舍五入</span></span><br><span class="line">	<span class="built_in">printf</span>(<span class="string">&quot;%0.1f\n&quot;</span>, <span class="number">0.54</span>); <span class="comment">//结果：0.5</span></span><br><span class="line">	<span class="built_in">printf</span>(<span class="string">&quot;%d\n&quot;</span>, <span class="number">5</span> / <span class="number">2</span>);   <span class="comment">//结果：2    直接除则不会</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
-</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">文章作者: </span><span class="post-copyright-info"><a href="https://mizukiusami.github.io">mizukiusami</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">文章链接: </span><span class="post-copyright-info"><a href="https://mizukiusami.github.io/2022/10/28/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/">https://mizukiusami.github.io/2022/10/28/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="https://mizukiusami.github.io" target="_blank">mizukiusami</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A7840%E8%80%83%E7%A0%94/">西南交大840考研</a></div><div class="post_share"><div class="social-share" data-image="https://ts1.cn.mm.bing.net/th/id/R-C.789ac4e5650ddc9ae9accc748a93d262?rik=RUa92o7DWOIf4Q&amp;riu=http%3a%2f%2fimage.sciencenet.cn%2fhome%2f202005%2f05%2f221746p7dn7pvr9zpkz8ba.jpg&amp;ehk=T%2bgktUy9nesGXRdqGnl1kNyq%2bej5Oot2tzAdSy5njtQ%3d&amp;risl=&amp;pid=ImgRaw&amp;r=0" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><div class="prev-post pull-left"><a href="/2022/11/01/hexo%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/"><img class="prev-cover" src="https://hexo.bootcss.com/icon/hexo.png" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post"><div class="pagination-info"><div class="label">上一篇</div><div class="prev_info">hexo博客搭建</div></div></a></div><div class="next-post pull-right"><a href="/2022/10/26/hello-world/"><img class="next-cover" src="https://w.wallhaven.cc/full/2y/wallhaven-2yg7x9.jpg" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="pagination-info"><div class="label">下一篇</div><div class="next_info">Hello World</div></div></a></div></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="is-center"><div class="avatar-img"><img src="/img/avatar.jpeg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info__name">mizukiusami</div><div class="author-info__description"></div></div><div class="card-info-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">19</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">18</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">8</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/MizukiUsami"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons is-center"><a class="social-icon" href="mailto:sheephaoxin@gmail.com" target="_blank" title="Email"><i class="fas fa-envelope"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#1-leetcode"><span class="toc-number">1.</span> <span class="toc-text">1.leetcode</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BE%8B%E9%A2%98%EF%BC%9A%E5%8A%9B%E6%89%A37%EF%BC%9A%E5%9B%9E%E6%96%87%E6%95%B0%EF%BC%88%E9%80%86%E5%BA%8F%E6%95%B0%E5%AD%97%EF%BC%89"><span class="toc-number">1.1.</span> <span class="toc-text">例题：力扣7：回文数（逆序数字）</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2-%E7%8E%8B%E9%81%93"><span class="toc-number">2.</span> <span class="toc-text">2.王道</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#3-%E5%A4%A9%E5%8B%A4"><span class="toc-number">3.</span> <span class="toc-text">3.天勤</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BE%8B6-1%EF%BC%9A%E6%B1%82%E4%BA%8C%E5%8F%89%E6%A0%91%E5%AD%98%E5%82%A8%E7%9A%84%E7%AE%97%E6%9C%AF%E8%A1%A8%E8%BE%BE%E5%BC%8F%E7%9A%84%E5%80%BC"><span class="toc-number">3.1.</span> <span class="toc-text">例6-1：求二叉树存储的算术表达式的值</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BE%8B6-3%EF%BC%9A%E6%89%BE%E6%8C%87%E5%AE%9A%E7%BB%93%E7%82%B9%EF%BC%88%E5%89%AA%E6%9E%9D%E6%93%8D%E4%BD%9C%EF%BC%89"><span class="toc-number">3.2.</span> <span class="toc-text">例6-3：找指定结点（剪枝操作）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BE%8B6-3%EF%BC%9A%E6%B1%82%E4%BA%8C%E5%8F%89%E6%A0%91%E5%AE%BD%E5%BA%A6"><span class="toc-number">3.3.</span> <span class="toc-text">例6-3：求二叉树宽度</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B9%A0%E9%A2%982-1-5%EF%BC%9A%E5%A1%AB%E5%85%85parent%E5%9F%9F"><span class="toc-number">3.4.</span> <span class="toc-text">习题2.1.5：填充parent域</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B9%A0%E9%A2%982-1-7%EF%BC%9A%E8%BE%93%E5%87%BA%E6%8C%87%E5%AE%9A%E7%BB%93%E7%82%B9%E5%B1%82%E5%8F%B7"><span class="toc-number">3.5.</span> <span class="toc-text">习题2.1.7：输出指定结点层号</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B9%A0%E9%A2%982-2-1%EF%BC%9A%E8%BE%93%E5%87%BA%E6%A0%B9%E7%BB%93%E7%82%B9%E5%88%B0%E6%AF%8F%E4%B8%AA%E5%8F%B6%E5%AD%90%E7%BB%93%E7%82%B9%E8%B7%AF%E5%BE%84"><span class="toc-number">3.6.</span> <span class="toc-text">习题2.2.1：输出根结点到每个叶子结点路径</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#4-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72005%E5%B9%B4840%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">4.</span> <span class="toc-text">4.西南交大2005年840程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC2%E9%A2%98%EF%BC%9A%E6%B1%82%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%AD%E5%87%BA%E7%8E%B0%E6%95%B4%E6%95%B0%E4%B8%AA%E6%95%B0"><span class="toc-number">4.1.</span> <span class="toc-text">第2题：求字符串中出现整数个数</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#5-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72006%E5%B9%B4840%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">5.</span> <span class="toc-text">5.西南交大2006年840程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC2%E9%A2%98%EF%BC%9A%E8%BF%94%E5%9B%9E%E6%AD%A3%E6%95%B4%E6%95%B0%E6%8C%87%E5%AE%9A%E6%9F%90%E4%BD%8D%E6%95%B0"><span class="toc-number">5.1.</span> <span class="toc-text">第2题：返回正整数指定某位数</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC4%E9%A2%98%EF%BC%9A%E7%BB%9F%E8%AE%A1%E5%8D%95%E8%AF%8D"><span class="toc-number">5.2.</span> <span class="toc-text">第4题：统计单词</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC5%E9%A2%98%EF%BC%9A%E5%8F%B6%E5%AD%90%E8%8A%82%E7%82%B9%E6%95%B0"><span class="toc-number">5.3.</span> <span class="toc-text">第5题：叶子节点数</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#6-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72007%E5%B9%B4840%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">6.</span> <span class="toc-text">6.西南交大2007年840程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC1%E9%A2%98%EF%BC%9A%E8%BF%AD%E4%BB%A3%E6%B1%82%E5%B9%B3%E6%96%B9%E6%A0%B9"><span class="toc-number">6.1.</span> <span class="toc-text">第1题：迭代求平方根</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC3%E9%A2%98%EF%BC%9A%E6%B1%82%E7%B4%A0%E5%9B%A0%E5%AD%90%E4%B9%98%E7%A7%AF"><span class="toc-number">6.2.</span> <span class="toc-text">第3题：求素因子乘积</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC5%E9%A2%98%EF%BC%9A%E4%BA%8C%E5%8F%89%E6%8E%92%E5%BA%8F%E6%A0%91%E5%88%A4%E6%96%AD"><span class="toc-number">6.3.</span> <span class="toc-text">第5题：二叉排序树判断</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#7-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72008%E5%B9%B4840%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">7.</span> <span class="toc-text">7.西南交大2008年840程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC4%E9%A2%98%EF%BC%9A%E6%B1%82%E4%BA%8C%E5%8F%89%E6%A0%91%E9%AB%98%E5%BA%A6"><span class="toc-number">7.1.</span> <span class="toc-text">第4题：求二叉树高度</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2012-840"><span class="toc-number">8.</span> <span class="toc-text">2012 840</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#8-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72013%E5%B9%B4840%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">9.</span> <span class="toc-text">8.西南交大2013年840程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC2%E9%A2%98%EF%BC%9A%E6%89%93%E5%8D%B0%E6%8C%87%E5%AE%9A%E5%AD%97%E7%AC%A6%E7%94%BB"><span class="toc-number">9.1.</span> <span class="toc-text">第2题：打印指定字符画</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC3%E9%A2%98%EF%BC%9A%E4%B8%BA%E4%B8%89%E5%8F%89%E9%93%BE%E8%A1%A8%E5%AD%98%E5%82%A8%E7%BB%93%E6%9E%84%E7%9A%84%E4%BA%8C%E5%8F%89%E6%A0%91%E6%8C%87%E5%AE%9A%E7%88%B6%E8%8A%82%E7%82%B9"><span class="toc-number">9.2.</span> <span class="toc-text">第3题：为三叉链表存储结构的二叉树指定父节点</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#9-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72014%E5%B9%B4%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">10.</span> <span class="toc-text">9.西南交大2014年程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC2%E9%A2%98%EF%BC%9A%E6%89%93%E5%8D%B0%E6%8C%87%E5%AE%9A%E5%AD%97%E7%AC%A6%E7%94%BB-1"><span class="toc-number">10.1.</span> <span class="toc-text">第2题：打印指定字符画</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC3%E9%A2%98%EF%BC%9A%E4%BA%8C%E5%8F%89%E6%A0%91%E4%B8%AD%E6%9F%A5%E6%89%BE%E6%8C%87%E5%AE%9A%E7%BB%93%E7%82%B9"><span class="toc-number">10.2.</span> <span class="toc-text">第3题：二叉树中查找指定结点</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#10-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72017%E5%B9%B4840%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">11.</span> <span class="toc-text">10.西南交大2017年840程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC2%E9%A2%98%EF%BC%9A%E5%AD%98%E5%82%A8%E5%AD%A6%E7%94%9F%E4%BF%A1%E6%81%AF"><span class="toc-number">11.1.</span> <span class="toc-text">第2题：存储学生信息</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#11-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72014%E5%B9%B4959%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">12.</span> <span class="toc-text">11.西南交大2014年959程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC10%E9%A2%98%EF%BC%88%E5%A1%AB%E7%A9%BA%E9%A2%98%EF%BC%89%EF%BC%9A%E4%BA%A4%E6%8D%A2%E4%BA%8C%E5%8F%89%E6%A0%91%E5%B7%A6%E5%8F%B3%E5%AD%90%E6%A0%91"><span class="toc-number">12.1.</span> <span class="toc-text">第10题（填空题）：交换二叉树左右子树</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC4%E9%A2%98%EF%BC%9A%E5%A4%8D%E5%88%B6%E4%BA%8C%E5%8F%89%E6%A0%91"><span class="toc-number">12.2.</span> <span class="toc-text">第4题：复制二叉树</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A1%A5%E5%85%85%EF%BC%9A%E5%BC%95%E7%94%A8%EF%BC%8C%E4%BC%A0%E5%80%BC%E5%8C%BA%E5%88%AB"><span class="toc-number">12.3.</span> <span class="toc-text">补充：引用，传值区别</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%BD%8D%E8%BF%90%E7%AE%97"><span class="toc-number">13.</span> <span class="toc-text">位运算</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#Brian-Kernighan%EF%BC%88%E5%8F%AF%E4%BB%A5%E7%94%A8%E4%BA%8E%E6%B8%85%E9%99%A4%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%95%B0%E4%B8%AD%E6%9C%80%E5%8F%B3%E4%BE%A7%E7%9A%841%EF%BC%89"><span class="toc-number">13.1.</span> <span class="toc-text">Brian Kernighan（可以用于清除二进制数中最右侧的1）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%B1%82%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%9C%80%E5%90%8E%E4%B8%80%E4%BD%8D"><span class="toc-number">13.2.</span> <span class="toc-text">求二进制最后一位</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%95%B4%E6%95%B0%E8%BD%AC%E8%A1%A5%E7%A0%81%EF%BC%9A"><span class="toc-number">14.</span> <span class="toc-text">整数转补码：</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%89%BE%E9%87%8D%E5%A4%8D%E5%AD%90%E4%B8%B2"><span class="toc-number">15.</span> <span class="toc-text">找重复子串</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%AD%97%E7%AC%A6%E4%B8%B2%E6%8B%BC%E6%8E%A5%E6%95%88%E7%8E%87%E9%97%AE%E9%A2%98"><span class="toc-number">16.</span> <span class="toc-text">字符串拼接效率问题</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%8D%95%E8%B0%83%E6%A0%88"><span class="toc-number">17.</span> <span class="toc-text">单调栈</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%9C%80%E5%A4%A7%E5%85%AC%E5%9B%A0%E6%95%B0gcd"><span class="toc-number">18.</span> <span class="toc-text">最大公因数gcd</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%85%B3%E4%BA%8EC-x2F-C-%E7%9A%84%E5%9B%9B%E8%88%8D%E4%BA%94%E5%85%A5%E6%9C%BA%E5%88%B6"><span class="toc-number">19.</span> <span class="toc-text">关于C&#x2F;C++的四舍五入机制</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2023/09/01/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AD%A6%E4%B9%A0/" title="人工智能学习"><img src="https://w.wallhaven.cc/full/7p/wallhaven-7p9pp9.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="人工智能学习"/></a><div class="content"><a class="title" href="/2023/09/01/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AD%A6%E4%B9%A0/" title="人工智能学习">人工智能学习</a><time datetime="2023-09-01T13:09:52.000Z" title="发表于 2023-09-01 21:09:52">2023-09-01</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2023/07/24/jvm%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" title="jvm学习笔记"><img src="https://w.wallhaven.cc/full/2y/wallhaven-2yg7x9.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="jvm学习笔记"/></a><div class="content"><a class="title" href="/2023/07/24/jvm%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" title="jvm学习笔记">jvm学习笔记</a><time datetime="2023-07-24T04:52:21.000Z" title="发表于 2023-07-24 12:52:21">2023-07-24</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2023/07/22/%E4%BD%BF%E7%94%A8%E4%BA%8B%E4%BB%B6%E7%9B%91%E5%90%AC%E6%9C%BA%E5%88%B6%E5%AE%9E%E7%8E%B0%E8%B7%A8%E6%A8%A1%E5%9D%97%E8%B0%83%E7%94%A8/" title="使用事件监听机制实现跨模块调用"><img src="https://ts1.cn.mm.bing.net/th/id/R-C.69dd8a82ca55bb1de4d0ffdbc9f4daf0?rik=NKOlnbGwjwMEkw&amp;riu=http%3a%2f%2fi1.3conline.com%2fimages%2fpiclib%2f201107%2f31%2fbatch%2f1%2f103987%2f1312116969924u40c1g4lg1.jpg&amp;ehk=fAsVeW%2foCuzT7UWQego4CAHK7BalfaOJkyTqNWcpbG4%3d&amp;risl=&amp;pid=ImgRaw&amp;r=0" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="使用事件监听机制实现跨模块调用"/></a><div class="content"><a class="title" href="/2023/07/22/%E4%BD%BF%E7%94%A8%E4%BA%8B%E4%BB%B6%E7%9B%91%E5%90%AC%E6%9C%BA%E5%88%B6%E5%AE%9E%E7%8E%B0%E8%B7%A8%E6%A8%A1%E5%9D%97%E8%B0%83%E7%94%A8/" title="使用事件监听机制实现跨模块调用">使用事件监听机制实现跨模块调用</a><time datetime="2023-07-22T08:21:27.000Z" title="发表于 2023-07-22 16:21:27">2023-07-22</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2023/07/12/Nacos/" title="Nacos"><img src="https://www.leixue.com/uploads/2020/07/Nacos.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Nacos"/></a><div class="content"><a class="title" href="/2023/07/12/Nacos/" title="Nacos">Nacos</a><time datetime="2023-07-12T07:38:18.000Z" title="发表于 2023-07-12 15:38:18">2023-07-12</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2023/06/01/Redis/" title="Redis"><img src="https://www.leixue.com/uploads/2019/05/Redis.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Redis"/></a><div class="content"><a class="title" href="/2023/06/01/Redis/" title="Redis">Redis</a><time datetime="2023-06-01T06:17:40.000Z" title="发表于 2023-06-01 14:17:40">2023-06-01</time></div></div></div></div></div></div></main><footer id="footer"><div id="footer-wrap"><div class="copyright">&copy;2022 - 2023 By mizukiusami</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">Hi, welcome to my blog!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="translateLink" type="button" title="简繁转换">简</button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="回到顶部"><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.min.js"></script><script>function panguFn () {
-  if (typeof pangu === 'object') pangu.autoSpacingPage()
-  else {
-    getScript('https://cdn.jsdelivr.net/npm/pangu/dist/browser/pangu.min.js')
-      .then(() => {
-        pangu.autoSpacingPage()
-      })
-  }
-}
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://mizukiusami.github.io">mizukiusami</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://mizukiusami.github.io/2022/10/28/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/">https://mizukiusami.github.io/2022/10/28/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://mizukiusami.github.io" target="_blank">mizukiusami</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E8%80%83%E7%A0%94/">考研</a><a class="post-meta__tags" href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/">数据结构</a><a class="post-meta__tags" href="/tags/%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A7/">西南交大</a></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/2022/11/01/hexo%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/" title="Hexo 博客搭建"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">Hexo 博客搭建</div></div><div class="info-2"><div class="info-item-1">为什么用 HexoHexo 是一个静态博客框架：本地写 Markdown，hexo generate 把它渲染成静态 HTML，再 hexo deploy 推到 GitHub Pages。整个过程没有服务端、没有数据库，访问速度取决于页面本身和 CDN。 好处是内容就是文件——source/_posts 里的 .md 就是全部资产，用 Git 管起来，换电脑、换主题都不丢东西。 安装与初始化先装 Node.js（这台机器是 18+），然后： 12345npm install -g hexo-clihexo init my-blogcd my-blognpm installhexo ser...</div></div></div></a></nav><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="giscus-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#1-leetcode"><span class="toc-number">1.</span> <span class="toc-text">1.leetcode</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BE%8B%E9%A2%98%EF%BC%9A%E5%8A%9B%E6%89%A37%EF%BC%9A%E5%9B%9E%E6%96%87%E6%95%B0%EF%BC%88%E9%80%86%E5%BA%8F%E6%95%B0%E5%AD%97%EF%BC%89"><span class="toc-number">1.1.</span> <span class="toc-text">例题：力扣7：回文数（逆序数字）</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2-%E7%8E%8B%E9%81%93"><span class="toc-number">2.</span> <span class="toc-text">2.王道</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#3-%E5%A4%A9%E5%8B%A4"><span class="toc-number">3.</span> <span class="toc-text">3.天勤</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BE%8B6-1%EF%BC%9A%E6%B1%82%E4%BA%8C%E5%8F%89%E6%A0%91%E5%AD%98%E5%82%A8%E7%9A%84%E7%AE%97%E6%9C%AF%E8%A1%A8%E8%BE%BE%E5%BC%8F%E7%9A%84%E5%80%BC"><span class="toc-number">3.1.</span> <span class="toc-text">例6-1：求二叉树存储的算术表达式的值</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BE%8B6-3%EF%BC%9A%E6%89%BE%E6%8C%87%E5%AE%9A%E7%BB%93%E7%82%B9%EF%BC%88%E5%89%AA%E6%9E%9D%E6%93%8D%E4%BD%9C%EF%BC%89"><span class="toc-number">3.2.</span> <span class="toc-text">例6-3：找指定结点（剪枝操作）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BE%8B6-3%EF%BC%9A%E6%B1%82%E4%BA%8C%E5%8F%89%E6%A0%91%E5%AE%BD%E5%BA%A6"><span class="toc-number">3.3.</span> <span class="toc-text">例6-3：求二叉树宽度</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B9%A0%E9%A2%982-1-5%EF%BC%9A%E5%A1%AB%E5%85%85parent%E5%9F%9F"><span class="toc-number">3.4.</span> <span class="toc-text">习题2.1.5：填充parent域</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B9%A0%E9%A2%982-1-7%EF%BC%9A%E8%BE%93%E5%87%BA%E6%8C%87%E5%AE%9A%E7%BB%93%E7%82%B9%E5%B1%82%E5%8F%B7"><span class="toc-number">3.5.</span> <span class="toc-text">习题2.1.7：输出指定结点层号</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B9%A0%E9%A2%982-2-1%EF%BC%9A%E8%BE%93%E5%87%BA%E6%A0%B9%E7%BB%93%E7%82%B9%E5%88%B0%E6%AF%8F%E4%B8%AA%E5%8F%B6%E5%AD%90%E7%BB%93%E7%82%B9%E8%B7%AF%E5%BE%84"><span class="toc-number">3.6.</span> <span class="toc-text">习题2.2.1：输出根结点到每个叶子结点路径</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#4-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72005%E5%B9%B4840%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">4.</span> <span class="toc-text">4.西南交大2005年840程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC2%E9%A2%98%EF%BC%9A%E6%B1%82%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%AD%E5%87%BA%E7%8E%B0%E6%95%B4%E6%95%B0%E4%B8%AA%E6%95%B0"><span class="toc-number">4.1.</span> <span class="toc-text">第2题：求字符串中出现整数个数</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#5-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72006%E5%B9%B4840%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">5.</span> <span class="toc-text">5.西南交大2006年840程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC2%E9%A2%98%EF%BC%9A%E8%BF%94%E5%9B%9E%E6%AD%A3%E6%95%B4%E6%95%B0%E6%8C%87%E5%AE%9A%E6%9F%90%E4%BD%8D%E6%95%B0"><span class="toc-number">5.1.</span> <span class="toc-text">第2题：返回正整数指定某位数</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC4%E9%A2%98%EF%BC%9A%E7%BB%9F%E8%AE%A1%E5%8D%95%E8%AF%8D"><span class="toc-number">5.2.</span> <span class="toc-text">第4题：统计单词</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC5%E9%A2%98%EF%BC%9A%E5%8F%B6%E5%AD%90%E8%8A%82%E7%82%B9%E6%95%B0"><span class="toc-number">5.3.</span> <span class="toc-text">第5题：叶子节点数</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#6-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72007%E5%B9%B4840%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">6.</span> <span class="toc-text">6.西南交大2007年840程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC1%E9%A2%98%EF%BC%9A%E8%BF%AD%E4%BB%A3%E6%B1%82%E5%B9%B3%E6%96%B9%E6%A0%B9"><span class="toc-number">6.1.</span> <span class="toc-text">第1题：迭代求平方根</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC3%E9%A2%98%EF%BC%9A%E6%B1%82%E7%B4%A0%E5%9B%A0%E5%AD%90%E4%B9%98%E7%A7%AF"><span class="toc-number">6.2.</span> <span class="toc-text">第3题：求素因子乘积</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC5%E9%A2%98%EF%BC%9A%E4%BA%8C%E5%8F%89%E6%8E%92%E5%BA%8F%E6%A0%91%E5%88%A4%E6%96%AD"><span class="toc-number">6.3.</span> <span class="toc-text">第5题：二叉排序树判断</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#7-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72008%E5%B9%B4840%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">7.</span> <span class="toc-text">7.西南交大2008年840程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC4%E9%A2%98%EF%BC%9A%E6%B1%82%E4%BA%8C%E5%8F%89%E6%A0%91%E9%AB%98%E5%BA%A6"><span class="toc-number">7.1.</span> <span class="toc-text">第4题：求二叉树高度</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2012-840"><span class="toc-number">8.</span> <span class="toc-text">2012 840</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#8-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72013%E5%B9%B4840%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">9.</span> <span class="toc-text">8.西南交大2013年840程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC2%E9%A2%98%EF%BC%9A%E6%89%93%E5%8D%B0%E6%8C%87%E5%AE%9A%E5%AD%97%E7%AC%A6%E7%94%BB"><span class="toc-number">9.1.</span> <span class="toc-text">第2题：打印指定字符画</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC3%E9%A2%98%EF%BC%9A%E4%B8%BA%E4%B8%89%E5%8F%89%E9%93%BE%E8%A1%A8%E5%AD%98%E5%82%A8%E7%BB%93%E6%9E%84%E7%9A%84%E4%BA%8C%E5%8F%89%E6%A0%91%E6%8C%87%E5%AE%9A%E7%88%B6%E8%8A%82%E7%82%B9"><span class="toc-number">9.2.</span> <span class="toc-text">第3题：为三叉链表存储结构的二叉树指定父节点</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#9-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72014%E5%B9%B4%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">10.</span> <span class="toc-text">9.西南交大2014年程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC2%E9%A2%98%EF%BC%9A%E6%89%93%E5%8D%B0%E6%8C%87%E5%AE%9A%E5%AD%97%E7%AC%A6%E7%94%BB-1"><span class="toc-number">10.1.</span> <span class="toc-text">第2题：打印指定字符画</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC3%E9%A2%98%EF%BC%9A%E4%BA%8C%E5%8F%89%E6%A0%91%E4%B8%AD%E6%9F%A5%E6%89%BE%E6%8C%87%E5%AE%9A%E7%BB%93%E7%82%B9"><span class="toc-number">10.2.</span> <span class="toc-text">第3题：二叉树中查找指定结点</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#10-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72017%E5%B9%B4840%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">11.</span> <span class="toc-text">10.西南交大2017年840程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC2%E9%A2%98%EF%BC%9A%E5%AD%98%E5%82%A8%E5%AD%A6%E7%94%9F%E4%BF%A1%E6%81%AF"><span class="toc-number">11.1.</span> <span class="toc-text">第2题：存储学生信息</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#11-%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A72014%E5%B9%B4959%E7%A8%8B%E5%BA%8F%E9%A2%98"><span class="toc-number">12.</span> <span class="toc-text">11.西南交大2014年959程序题</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC10%E9%A2%98%EF%BC%88%E5%A1%AB%E7%A9%BA%E9%A2%98%EF%BC%89%EF%BC%9A%E4%BA%A4%E6%8D%A2%E4%BA%8C%E5%8F%89%E6%A0%91%E5%B7%A6%E5%8F%B3%E5%AD%90%E6%A0%91"><span class="toc-number">12.1.</span> <span class="toc-text">第10题（填空题）：交换二叉树左右子树</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC4%E9%A2%98%EF%BC%9A%E5%A4%8D%E5%88%B6%E4%BA%8C%E5%8F%89%E6%A0%91"><span class="toc-number">12.2.</span> <span class="toc-text">第4题：复制二叉树</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A1%A5%E5%85%85%EF%BC%9A%E5%BC%95%E7%94%A8%EF%BC%8C%E4%BC%A0%E5%80%BC%E5%8C%BA%E5%88%AB"><span class="toc-number">12.3.</span> <span class="toc-text">补充：引用，传值区别</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%BD%8D%E8%BF%90%E7%AE%97"><span class="toc-number">13.</span> <span class="toc-text">位运算</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#Brian-Kernighan%EF%BC%88%E5%8F%AF%E4%BB%A5%E7%94%A8%E4%BA%8E%E6%B8%85%E9%99%A4%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%95%B0%E4%B8%AD%E6%9C%80%E5%8F%B3%E4%BE%A7%E7%9A%841%EF%BC%89"><span class="toc-number">13.1.</span> <span class="toc-text">Brian Kernighan（可以用于清除二进制数中最右侧的1）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%B1%82%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%9C%80%E5%90%8E%E4%B8%80%E4%BD%8D"><span class="toc-number">13.2.</span> <span class="toc-text">求二进制最后一位</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%95%B4%E6%95%B0%E8%BD%AC%E8%A1%A5%E7%A0%81%EF%BC%9A"><span class="toc-number">14.</span> <span class="toc-text">整数转补码：</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%89%BE%E9%87%8D%E5%A4%8D%E5%AD%90%E4%B8%B2"><span class="toc-number">15.</span> <span class="toc-text">找重复子串</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%AD%97%E7%AC%A6%E4%B8%B2%E6%8B%BC%E6%8E%A5%E6%95%88%E7%8E%87%E9%97%AE%E9%A2%98"><span class="toc-number">16.</span> <span class="toc-text">字符串拼接效率问题</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%8D%95%E8%B0%83%E6%A0%88"><span class="toc-number">17.</span> <span class="toc-text">单调栈</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%9C%80%E5%A4%A7%E5%85%AC%E5%9B%A0%E6%95%B0gcd"><span class="toc-number">18.</span> <span class="toc-text">最大公因数gcd</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%85%B3%E4%BA%8EC-x2F-C-%E7%9A%84%E5%9B%9B%E8%88%8D%E4%BA%94%E5%85%A5%E6%9C%BA%E5%88%B6"><span class="toc-number">19.</span> <span class="toc-text">关于C&#x2F;C++的四舍五入机制</span></a></li></ol></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2022 - 2026 By mizukiusami</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 6.3.0</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.3</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.3"></script><script src="/js/main.js?v=5.7.3"></script><script src="https://fastly.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.umd.min.js"></script><script src="https://fastly.jsdelivr.net/npm/instant.page@5.2.0/instantpage.min.js" type="module"></script><script src="https://fastly.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js"></script><div class="js-pjax"><script>(() => {
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = {"data-lang":"zh-CN"}
 
-function panguInit () {
-  if (true){
-    GLOBAL_CONFIG_SITE.isPost && panguFn()
+  const getGiscusTheme = theme => theme === 'dark' ? 'dark' : 'light'
+
+  const createScriptElement = config => {
+    const ele = document.createElement('script')
+    Object.entries(config).forEach(([key, value]) => {
+      ele.setAttribute(key, value)
+    })
+    return ele
+  }
+
+  const loadGiscus = (el = document, key) => {
+    const mappingConfig = isShuoshuo
+      ? { 'data-mapping': 'specific', 'data-term': key }
+      : { 'data-mapping': (option && option['data-mapping']) || 'pathname' }
+
+    const giscusConfig = {
+      src: 'https://giscus.app/client.js',
+      'data-repo': 'MizukiUsami/MizukiUsami.github.io',
+      'data-repo-id': 'R_kgDOITzIWg',
+      'data-category-id': 'DIC_kwDOITzIWs4DNOqv',
+      'data-theme': getGiscusTheme(document.documentElement.getAttribute('data-theme')),
+      'data-reactions-enabled': '1',
+      crossorigin: 'anonymous',
+      async: true,
+      ...option,
+      ...mappingConfig
+    }
+
+    const scriptElement = createScriptElement(giscusConfig)
+
+    el.querySelector('#giscus-wrap').appendChild(scriptElement)
+
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyGiscus = () => {
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+  }
+
+  const changeGiscusTheme = theme => {
+    const iframe = document.querySelector('#giscus-wrap iframe')
+    if (iframe) {
+      const message = {
+        giscus: {
+          setConfig: {
+            theme: getGiscusTheme(theme)
+          }
+        }
+      }
+      iframe.contentWindow.postMessage(message, 'https://giscus.app')
+    }
+  }
+
+  btf.addGlobalFn('themeChange', changeGiscusTheme, 'giscus')
+
+  if (isShuoshuo) {
+    'Giscus' === 'Giscus'
+      ? window.shuoshuoComment = { loadComment: loadGiscus }
+      : window.loadOtherComment = loadGiscus
+    return
+  }
+
+  if ('Giscus' === 'Giscus' || !true) {
+    if (true) btf.loadComment(document.getElementById('giscus-wrap'), loadGiscus)
+    else loadGiscus()
   } else {
-    panguFn()
+    window.loadOtherComment = loadGiscus
   }
-}
-
-document.addEventListener('DOMContentLoaded', panguInit)</script><div class="js-pjax"></div><canvas class="fireworks" mobile="false"></canvas><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/fireworks.min.js"></script><script defer="defer" id="ribbon" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/canvas-ribbon.min.js" size="150" alpha="0.6" zIndex="-1" mobile="false" data-click="true"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
+})()</script></div><canvas class="fireworks" mobile="false"></canvas><script src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/fireworks.min.js"></script><script defer="defer" id="ribbon" src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-ribbon.min.js" size="150" alpha="0.6" zIndex="-1" mobile="true" data-click="true"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章…" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js?v=5.7.3"></script></div></div></body></html>

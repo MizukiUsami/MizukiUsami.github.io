@@ -1,0 +1,120 @@
+/* ===========================================
+   二次元轻改造（A 档）
+   只覆盖视觉层，不动主题源码；
+   themes/butterfly 保持上游纯净，方便以后 pull
+   =========================================== */
+
+/* 奶油白底，替代默认的冷调浅蓝（只作用于浅色模式，不要污染夜间模式） */
+html:not([data-theme='dark']) {
+  --global-bg: #fdf8fa;
+}
+
+/* 卡片：大圆角 + 柔和樱粉阴影 */
+#recent-posts > .recent-post-item,
+.card-widget,
+#post,
+#page,
+#archive,
+.post-copyright,
+#pagination .page-number {
+  border-radius: 16px;
+}
+
+#recent-posts > .recent-post-item,
+.card-widget {
+  box-shadow:
+    0 6px 24px rgba(232, 111, 147, 0.09),
+    0 2px 6px rgba(0, 0, 0, 0.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#recent-posts > .recent-post-item:hover,
+.card-widget:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 10px 30px rgba(232, 111, 147, 0.16),
+    0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+/* 头像：粉色描边 + 一圈柔光 */
+#card-info .avatar-img img,
+#sidebar .avatar-img img {
+  border: 3px solid rgba(232, 111, 147, 0.55);
+  box-shadow: 0 0 0 6px rgba(232, 111, 147, 0.1);
+}
+
+/* 正文链接：虚线感的下划线，hover 加深 */
+#article-container a:not(.headerlink) {
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: rgba(232, 111, 147, 0.45);
+  text-underline-offset: 3px;
+}
+
+#article-container a:not(.headerlink):hover {
+  text-decoration-color: rgba(217, 79, 122, 0.85);
+}
+
+/* 标签做成胶囊 */
+#article-container .tag-link,
+.tag-cloud-list a,
+#post .post-copyright-meta,
+#post .post-copyright-link {
+  border-radius: 999px;
+}
+
+/* 二级标题左侧的樱粉竖条，稍宽一点更有手账感 */
+#article-container h2::before {
+  background: #e86f93;
+}
+
+/* ---------- 夜间模式 ---------- */
+/* 5.7.3 在部分环境下暗色卡片仍按浅色渲染，这里显式兜底，
+   保证深色下卡片是深灰而不是白卡片 + 深字 */
+[data-theme='dark'] #post,
+[data-theme='dark'] #archive,
+[data-theme='dark'] #page,
+[data-theme='dark'] #aside-content .card-widget,
+[data-theme='dark'] #recent-posts > .recent-post-item,
+[data-theme='dark'] #pagination .page-number,
+[data-theme='dark'] #post .post-copyright {
+  background: #17171b !important;
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+[data-theme='dark'] #article-container {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+[data-theme='dark'] #article-container a:not(.headerlink) {
+  text-decoration-color: rgba(232, 111, 147, 0.5);
+}
+
+/* ---------- 头图：窄屏换竖版裁切，避免 16:9 被放大到只看见几根头发 ---------- */
+@media screen and (max-width: 768px) {
+  #page-header {
+    background-image: url('/img/banner-mobile.jpg') !important;
+    background-position: 50% 35% !important;
+  }
+}
+
+/* 首屏标题压在图上的位置比较亮，压一层渐隐保证白字可读（不整体压暗，保留插画） */
+#page-header:before {
+  background: linear-gradient(
+    180deg,
+    rgba(16, 20, 34, 0.40) 0%,
+    rgba(16, 20, 34, 0.20) 38%,
+    rgba(16, 20, 34, 0.34) 62%,
+    rgba(16, 20, 34, 0.55) 100%
+  );
+}
+
+/* 站名与副标题加一层柔和投影，浅色插画上也不会糊 */
+#page-header #site-title,
+#page-header #site-subtitle,
+#page-header #post-info .post-title {
+  text-shadow:
+    0 2px 14px rgba(10, 12, 20, 0.65),
+    0 1px 3px rgba(10, 12, 20, 0.55);
+}
+
